@@ -1,5 +1,5 @@
 # ggPlays
-ggPlays, a Goodreads clone, is a website for users to review/rate online games, this includes video games and games in digital format.
+ggPlays, a Goodreads clone, is a website for users to review/rate online games, this includes video games.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
