@@ -36,17 +36,23 @@
 
 ## Create Reviews
 * As a logged in user, I want to be able to post new reviews.
-   * When I'm on the /new-reviews page:
+   * When I'm on the /new-reviews page :
       * I can write and submit a new review.
          * So that I can share my thoughts about online games with friends.
 
 ## View Reviews
-* As a logged in user or logged out user, I want to be able to view a selection of reviews of the most popular games.
-   * When I'm on the / page:
+* As a logged in user or logged out user, I want to be able to view a selection of reviews of a game.
+   * When I'm on the `/games/reviews` page :
       * I can view the reviews based off of the game's popularity.
          * So that I can read and interact with the thoughts of my friends.
 
 * As a logged in user or logged out user, I want to be able to view a specific review and its associated comments and votes.
-   * When I'm on the /:
+   * When I'm on the `/games/reviews/:id` :
       * I can view the reviews based off of the game's popularity.
          * So that I can read and interact with the thoughts of my friends.
+## Updating Reviews
+* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that it appears.
+  * When I'm on the `/games/reviews`
+     * I could edit the score and edit the content of the review.  
+        * 
+           *
