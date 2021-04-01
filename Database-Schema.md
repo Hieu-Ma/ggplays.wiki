@@ -63,10 +63,10 @@
 | title       | varchar   | not null              |
 | score       | integer   | not null              |
 | description | varchar   | not null              |
-| userId    | integer   | not null              |
-| gameId     | integer   | not null              |
-| prosId     | integer   | not null              |
-| consId     | integer   | not null              |
+| userId      | integer   | not null              |
+| gameId      | integer   | not null, foreign key |
+| prosId      | integer   | not null, foreign key |
+| consId      | integer   | not null, foreign key |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
 
