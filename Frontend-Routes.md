@@ -30,3 +30,11 @@ This page displays the game's page that will include the developer, genre, platf
 ## `/profile`
 This page displays the user's profile which includes their links to their game shelves and reviews.
 * `GET /profile`
+* `POST /reviews/:id/edit`
+* `POST /reviews/:id/delete`
+
+## `/game-shelves`
+This page displays the user's profile which includes their links to their game shelves and reviews.
+* `GET /game-shelves`
+* `POST /add`
+* `POST /remove`
