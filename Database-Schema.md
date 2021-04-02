@@ -1,4 +1,7 @@
 # Database Schema
+<img src="https://i.ibb.co/dkjv15Z/gg-Plays-Schema.png" alt="gg-Plays-Schema">
+
+
 ## `users`
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -75,3 +78,5 @@
 * `gameId` references `games` table
 * `proId` references `pros` table
 * `conId` references `cons` table
+
+***
