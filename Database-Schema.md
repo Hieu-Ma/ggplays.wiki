@@ -45,6 +45,7 @@
 | genreId      | integer   | not null, foreign key |
 | createdAt    | timestamp | not null              |
 | updatedAt    | timestamp | not null              |
+* `genreId` references `genres` table
 
 ## `gameshelves`
 | column name | data type | details               |
@@ -55,6 +56,8 @@
 | gameId      | integer   | not null, foreign key |
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
+* `userId` references `users` table
+* `gameId` references `games` table
 
 ## `reviews`
 | column name | data type | details               |
@@ -69,7 +72,6 @@
 | conId      | integer   | not null, foreign key |
 | createdAt  | timestamp | not null              |
 | updatedAt  | timestamp | not null              |
-
-
-
-
+* `gameId` references `games` table
+* `proId` references `pros` table
+* `conId` references `cons` table
