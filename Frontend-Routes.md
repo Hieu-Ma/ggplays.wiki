@@ -1,20 +1,20 @@
 # User-facing routes
 
-## `/user/login`
+## `/user/log-in`
 ### Log in page
 This page displays a log in form
-* `GET /login`
-* `POST /login`
+* `GET /log-in`
+* `POST /log-in`
 * `POST /demo-user`
 
-## `/user/logout`
-* `POST /logout`
+## `/user/log-out`
+* `POST /log-out`
 
-## `/user/signup`
+## `/user/sign-up`
 ### Sign up page
 This page displays a sign up form
-* `GET /signup`
-* `POST /signup`
+* `GET /sign-up`
+* `POST /sign-up`
 
 ## `/`
 This page displays the most recent and most popular games with their rating, as well as a navigation bar with login/signup or logout buttons.
