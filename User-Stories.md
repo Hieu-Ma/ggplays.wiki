@@ -32,9 +32,24 @@
       * I can log out of my account and be redirected to a page displaying recent reviews.
           * So that I can easily log out to keep my information secure.
 
+# Games
+## Viewing Games
+* As a logged in or logged out user, I want to be able to see a list of games
+   * When on the `/`:
+      * I can view categories of games and I can click on a specific game
+         * So that I can view information about the game and be able to create/edit/delete my review on that game
+
+# Play Status Shelf
+## Updating Play Status Shelf
+
+
+## Creating Play Status Shelf
+* As a logged in user, I want to be able to create my own Play Status Shelf
+   * When I'm on the `/games/:id`
+
 # Reviews
 
-## Create Reviews
+## Creating Reviews
 * As a logged in user, I want to be able to post new reviews.
    * When I'm on the `/games/:id`:
       * I can write and submit a new review.
