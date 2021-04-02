@@ -36,7 +36,7 @@
 
 ## Create Reviews
 * As a logged in user, I want to be able to post new reviews.
-   * When I'm on the /new-reviews page :
+   * When I'm on the `/games/:id`:
       * I can write and submit a new review.
          * So that I can share my thoughts about online games with friends.
 
