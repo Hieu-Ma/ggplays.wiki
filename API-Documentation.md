@@ -15,3 +15,6 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may delete their play status without causing a refresh/redirect.
    * `DELETE /api/games/:id/`
 
+## Game Shelves
+* A logged in user may create a new game shelf without causing a refresh/redirect.
+   * `GET /api/game-shelves/shelves/:id`
