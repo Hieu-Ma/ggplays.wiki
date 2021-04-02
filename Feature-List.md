@@ -4,7 +4,7 @@ ggPlays, a Goodreads clone, is a website for users to review/rate online games, 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like marking a game as played/not-played, giving reviews/ratings).
+* Users can't use certain features without logging in (like marking a game's play status and giving reviews/ratings).
 * Logged in users are directed to their profile page which displays their reviews/rating.
 * Logged out users are directed to a page displaying several recent game reviews.
 
@@ -14,13 +14,13 @@ ggPlays, a Goodreads clone, is a website for users to review/rate online games, 
 * displays the list games to review
 
 ## 4. Play Status
-* Have a have-played, not-played, want-to-play status.
+* Have a have-played, currently-playing, want-to-play status.
 
 ## 5. Game Shelves
 * Allow the ability to create new game shelves.
 * Ability to remove game shelves.
 * Display Game shelves.
-* Have 3 pre-determined game shelves (have-played, not-played, currently-playing, want-to-play status).
+* Have 3 pre-determined game shelves (have-played, currently-playing, want-to-play status).
 
 ## 6. Reviews
 * Logged in users can post reviews/ratings.
