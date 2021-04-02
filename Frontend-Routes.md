@@ -22,3 +22,8 @@ This page displays the game's page that will include the developer, genre, platf
 * `POST /games/:id/review`
 * `PUT /review/:id`
 * `DELETE /review/:id`
+
+## `/profile`
+* `GET /profile`
+
+* `GET /game-shelves/shelves/:id`
