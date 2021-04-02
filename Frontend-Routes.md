@@ -7,14 +7,14 @@ This page displays a log in form
 * `POST /login`
 * `POST /demo-user`
 
+## `/logout`
+* `POST /logout`
+
 ## `/signup`
 ### Sign up page
 This page displays a sign up form
 * `GET /signup`
 * `POST /signup`
-
-## `/logout`
-* `POST /logout`
 
 ## `/`
 This page displays the most recent and most popular games with their rating, as well as a navigation bar with login/signup or logout buttons.
