@@ -1,16 +1,16 @@
 # User-facing routes
 
-## `/login`
+## `/user/login`
 ### Log in page
 This page displays a log in form
 * `GET /login`
 * `POST /login`
 * `POST /demo-user`
 
-## `/logout`
+## `/user/logout`
 * `POST /logout`
 
-## `/signup`
+## `/user/signup`
 ### Sign up page
 This page displays a sign up form
 * `GET /signup`
