@@ -24,6 +24,5 @@ This page displays the game's page that will include the developer, genre, platf
 * `DELETE /review/:id`
 
 ## `/profile`
+This page displays the user's profile which includes their links to their game shelves and reviews.
 * `GET /profile`
-
-* `GET /game-shelves/shelves/:id`
