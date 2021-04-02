@@ -3,35 +3,35 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| user_name       | string    | not null, unique      | 
+| username       | string    | not null, unique      | 
 | email           | string    | not null, unique      |
-| hashed_password | string    | not null              |
-| created_at      | datetime  | not null              | 
-| updated_at      | datetime  | not null              |
+| hashedPassword | string    | not null              |
+| createdAt      | datetime  | not null              | 
+| updatedAt      | datetime  | not null              |
 
 ## `genres`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | type        | varchar   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
 ## `pros`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | content     | varchar   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
 ## `cons`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | content     | varchar   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
 ## `games`
 | column name  | data type | details               |
@@ -46,15 +46,15 @@
 | createdAt    | timestamp | not null              |
 | updatedAt    | timestamp | not null              |
 
-## `gameShelves`
+## `gameshelves`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| play_status | string    | not null              |
+| playStatus | string    | not null              |
 | userId      | integer   | not null, foreign key |
 | gameId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
 ## `reviews`
 | column name | data type | details               |
@@ -65,10 +65,10 @@
 | description | varchar   | not null              |
 | userId      | integer   | not null              |
 | gameId      | integer   | not null, foreign key |
-| prosId      | integer   | not null, foreign key |
-| consId      | integer   | not null, foreign key |
-| created_at  | timestamp | not null              |
-| updated_at  | timestamp | not null              |
+| proId      | integer   | not null, foreign key |
+| conId      | integer   | not null, foreign key |
+| createdAt  | timestamp | not null              |
+| updatedAt  | timestamp | not null              |
 
 
 
