@@ -15,6 +15,8 @@ ggPlays, a Goodreads clone, is a website for users to review/rate online games, 
 
 ## 4. Game Shelf
 * Have a have-played, currently-playing, want-to-play default shelf.
+* Allow the ability to add books to a game shelf.
+* Ability to remove book(s) from a game shelf.
 
 ## 5. Game Shelves
 * Allow the ability to create new game shelves.
