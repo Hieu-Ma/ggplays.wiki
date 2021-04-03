@@ -32,26 +32,76 @@
       * I can log out of my account and be redirected to a page displaying recent reviews.
           * So that I can easily log out to keep my information secure.
 
+***
+
 # Games
 ## Viewing Games
-* As a logged in or logged out user, I want to be able to see a list of games
-   * When on the `/`:
-      * I can view categories of games and I can click on a specific game
-         * So that I can view information about the game and be able to create/edit/delete my review on that game
+* As a logged in or logged out user, I want to be able to see a list of games and as a logged in user I want to be able to create or modify a review on a game.
+   * When I am on the `/`:
+      * I can view categories of games and I can click on a specific game.
+         * So that I can view information about the game and be able to create/edit/delete my review on that game.
+## Adding Games
+* As a logged in user, I want to be able to add a game to a game shelf of my choosing.
+   * When I am on the `/games/:id`:
+      * I can choose click on a dropdown option to choose a game shelf to add the game to.
+         * So that I can add that game to my game shelf/shelves.
 
-# Play Status Shelf
-## Updating Play Status Shelf
+***
+`chris: Game Shelf and Game Shelves, do we need both? They are two different features on our MVP. A lot of what goes into Game Shelf feels like it should be in Games instead.`
+# Game Shelf
+## Viewing Game Shelf
+* As a logged in user, I want to be able to see a list of all games associated with a specific game shelf.
+   * When I am on the `/game-shelves/:id`:
+      * I can view all games in the associated game shelf.
+         * So that I can keep track of what games I have in each game shelf.
 
+## Updating Game Shelf
+* As a logged in user, I want to be able to add a game to a shelf of my choosing.
+   * When I'm on the `/game-shelves/:id`:
+      * I can click a button to edit what shelf/shelves a game belongs to.
+         * So that I can change what game shelf/shelves my game is associated with.
 
-## Creating Play Status Shelf
-* As a logged in user, I want to be able to create my own Play Status Shelf
-   * When I'm on the `/games/:id`
+## Deleting Game Shelf
+* As a logged in user, I want to be able to delete a game from a shelf of my choosing.
+   * When I'm on the `/game-shelves/:id/edit`
+      * I can click a button to delete a game from a game shelf that it is associated with.
+         * So that I can remove a game I no longer want in a game shelf collection.
+
+***
+*`chris: do we use game-shelf or game-shelves for our paths in Game Shelves?
+also, Viewing Game Shelves -> the last two statements sound like it should be inside of Viewing Game Shelf instead.`
+# Game Shelves
+
+## Viewing Game Shelves
+* As a logged in user, I want to be able to view my game shelves and the games associated with the appropriate shelf
+   * When I'm on the `/game-shelves`:
+      * I can click on a game shelf in a list of game shelves to see all of my games associated with that game shelf.
+         * So that I can see what games are associated with a specific game shelf.
+
+## Creating Game Shelves
+* As a logged in user, I want to be able to create my own game shelf.
+   * When I'm on the `/game-shelves` or `/game-shelves/edit`:
+      * I can click a button to create a new game shelf.
+         * So I can add a game shelf to my game shelves collection.
+
+## Deleting Game Shelves
+* As a logged in user, I want to be able to delete a game shelf that I have created.
+   * When I'm on the `/game-shelves/edit`:
+      * I can click a button to delete a game shelf that I have created.
+         * So that I can remove any game shelves and the associated game that I no longer want/need.
+
+## Updating Game Shelves
+* As a logged in user, I want to be able to update the name of a game shelf that I have created.
+   * When I'm on the `/game-shelves/edit`:
+      * I can click on a button to rename a game shelf that I have created.
+         * So that I can change the name of a game shelf without affecting the games in that shelf.
+
+***
 
 # Reviews
-
 ## Creating Reviews
 * As a logged in user, I want to be able to post new reviews.
-   * When I'm on the `/games/:id`:
+   * When I'm on the `/games/:id` or `/game-shelves/:id`:
       * I can write and submit a new review.
          * So that I can share my thoughts about online games with friends.
 
@@ -69,7 +119,7 @@
 ## Updating Reviews
 * As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that it appears.
   * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews`
-     * I can edit the rating and the content of the review.  
+     * I can edit the rating and the content of the review.
         * So that I can make any changes to my review.
 
 ## Deleting Reviews
