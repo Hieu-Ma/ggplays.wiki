@@ -85,6 +85,7 @@
 | con_id      | integer   | not null, foreign key |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
+* `user_id` references `users` table
 * `game_id` references `games` table
 * `pro_id` references `pros` table
 * `con_id` references `cons` table
