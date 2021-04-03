@@ -79,7 +79,7 @@
 | title       | varchar   | not null              |
 | score       | integer   | not null              |
 | description | varchar   | not null              |
-| user_id      | integer   | not null              |
+| user_id      | integer   | not null, foreign key |
 | game_id      | integer   | not null, foreign key |
 | pro_id      | integer   | not null, foreign key |
 | con_id      | integer   | not null, foreign key |
