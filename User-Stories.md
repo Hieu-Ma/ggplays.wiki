@@ -12,7 +12,7 @@
 
 ## Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the `/login` page:
+   * When I'm on the `/log-in` page:
       * I would like to be able to enter my email and password on a clearly laid out form.
       * I would like the website to log me in upon successful completion of the log-in form.
          * So that I can seamlessly access the site's functionality.
@@ -22,7 +22,7 @@
 
 ## Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the `/signup` or `/login` pages:
+   * When I'm on either the `/sign-up` or `/log-in` pages:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -73,26 +73,26 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
 # Game Shelves
 
 ## Viewing Game Shelves
-* As a logged in user, I want to be able to view my game shelves and the games associated with the appropriate shelf
-   * When I'm on the `/game-shelves`:
+* As a logged in user, I want to be able to view my game shelves and the games associated with the appropriate shelf.
+   * When I'm on the `/game-shelves` page:
       * I can click on a game shelf in a list of game shelves to see all of my games associated with that game shelf.
          * So that I can see what games are associated with a specific game shelf.
 
 ## Creating Game Shelves
 * As a logged in user, I want to be able to create my own game shelf.
-   * When I'm on the `/game-shelves` or `/game-shelves/edit`:
+   * When I'm on the `/game-shelves` or `/game-shelves/edit` page:
       * I can click a button to create a new game shelf.
          * So I can add a game shelf to my game shelves collection.
 
 ## Deleting Game Shelves
 * As a logged in user, I want to be able to delete a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit`:
+   * When I'm on the `/game-shelves/edit` page:
       * I can click a button to delete a game shelf that I have created.
          * So that I can remove any game shelves and the associated game that I no longer want/need.
 
 ## Updating Game Shelves
 * As a logged in user, I want to be able to update the name of a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit`:
+   * When I'm on the `/game-shelves/edit` page:
       * I can click on a button to rename a game shelf that I have created.
          * So that I can change the name of a game shelf without affecting the games in that shelf.
 
@@ -101,7 +101,7 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
 # Reviews
 ## Creating Reviews
 * As a logged in user, I want to be able to post new reviews.
-   * When I'm on the `/games/:id` or `/game-shelves/:id`:
+   * When I'm on the `/games/:id` or `/game-shelves/:id` page:
       * I can write and submit a new review.
          * So that I can share my thoughts about online games with friends.
 
@@ -118,12 +118,12 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
 
 ## Updating Reviews
 * As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that it appears.
-  * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews`
+  * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews` page:
      * I can edit the rating and the content of the review.
         * So that I can make any changes to my review.
 
 ## Deleting Reviews
 * As a logged in user, I want to be able to delete my review/rating by clicking a delete button associated with the review anywhere that it appears.
-  * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews`
+  * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews` page:
      * I can click "Delete" to permanently delete a review/rating I have posted.
         * So that when I realize I shouldn't have publicly said something, I can easily remove it.
