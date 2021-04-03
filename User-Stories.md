@@ -117,7 +117,7 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
          * So that I can read and interact with the thoughts of my friends.
 
 ## Updating Reviews
-* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that it appears.
+* As a logged in user, I want to be able to edit my review by clicking an edit button associated with the review anywhere that it appears.
   * When I'm on the `/games/reviews`, `/games/reviews/:id`, or `/users/:id/reviews` page:
      * I can edit the rating and the content of the review.
         * So that I can make any changes to my review.
