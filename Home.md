@@ -1,4 +1,4 @@
-# Welcome to the ggplays wiki!
+# Welcome to the ggPlays wiki!
 This example will be based off of [Goodreads](https://www.goodreads.com/).
 
 ggPlays, a [Goodreads](https://www.goodreads.com/) clone, is a website for users to review and rate online video games.
