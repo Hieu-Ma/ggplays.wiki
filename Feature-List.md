@@ -13,7 +13,7 @@ ggPlays, a Goodreads clone, is a website for users to review/rate online games, 
 ## 3. Games
 * displays the list games to review
 
-## 4. Play Status
+## 4. Game Shelf
 * Have a have-played, currently-playing, want-to-play status.
 
 ## 5. Game Shelves
