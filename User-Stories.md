@@ -57,7 +57,7 @@
 
 ## Creating Game Shelf
 * As a logged in user, I want to be able to add a game shelf of my choosing.
-   * When I'm on the `/game-shelves` or `/game-shelves/edit` page:
+   * When I'm on the `/game-shelves` page:
       * I can click a button to create a game shelf.
          * So that I create a category to store my games.
 
@@ -85,7 +85,7 @@
 
 ## Deleting Game Shelves
 * As a logged in user, I want to be able to delete a game shelf that I have created.
-   * When I'm on the `/game-shelves/:id` or `/game-shelves/edit` page:
+   * When I'm on the `/game-shelves/edit` page:
       * I can click a button to delete a game shelf that I have created.
          * So that I can remove any game shelves and the associated game that I no longer want/need.
 
