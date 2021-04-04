@@ -22,7 +22,7 @@
 
 ## Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the `/sign-up` or `/log-in` pages:
+   * When I'm on either the `/sign-up` or `/log-in` page:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -37,35 +37,35 @@
 # Games
 ## Viewing Games
 * As a logged in or logged out user, I want to be able to see a list of games and as a logged in user I want to be able to create or modify a review on a game.
-   * When I am on the `/`:
+   * When I am on the `/` page:
       * I can view categories of games and I can click on a specific game.
          * So that I can view information about the game and be able to create/edit/delete my review on that game.
 ## Adding Games
 * As a logged in user, I want to be able to add a game to a game shelf of my choosing.
-   * When I am on the `/games/:id`:
-      * I can choose click on a dropdown option to choose a game shelf to add the game to.
-         * So that I can add that game to my game shelf/shelves.
+   * When I am on the `/games/:id` page:
+      * I can click on a dropdown option to choose a game shelf to add the game to.
+         * So that I can add that game to my game shelf.
 
 ***
-`chris: Game Shelf and Game Shelves, do we need both? They are two different features on our MVP. A lot of what goes into Game Shelf feels like it should be in Games instead.`
+
 # Game Shelf
 ## Viewing Game Shelf
 * As a logged in user, I want to be able to see a list of all games associated with a specific game shelf.
-   * When I am on the `/game-shelves/:id`:
+   * When I am on the `/shelves/:id` page:
       * I can view all games in the associated game shelf.
          * So that I can keep track of what games I have in each game shelf.
 
-## Updating Game Shelf
-* As a logged in user, I want to be able to add a game to a shelf of my choosing.
-   * When I'm on the `/game-shelves/:id`:
-      * I can click a button to edit what shelf/shelves a game belongs to.
-         * So that I can change what game shelf/shelves my game is associated with.
+## Creating Game Shelf
+* As a logged in user, I want to be able to add a game shelf of my choosing.
+   * When I'm on the `/shelves` page:
+      * I can click a button to create a game shelf.
+         * So that I can add games to this shelf.
 
 ## Deleting Game Shelf
-* As a logged in user, I want to be able to delete a game from a shelf of my choosing.
-   * When I'm on the `/game-shelves/:id/edit`
-      * I can click a button to delete a game from a game shelf that it is associated with.
-         * So that I can remove a game I no longer want in a game shelf collection.
+* As a logged in user, I want to be able to delete a shelf from my game shelves.
+   * When I'm on the `/shelves/:id/delete` page:
+      * I can click a button to delete a game shelf.
+         * So that I can remove a shelf I no longer want in the a game shelves.
 
 ***
 *`chris: do we use game-shelf or game-shelves for our paths in Game Shelves?
@@ -92,7 +92,7 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
 
 ## Updating Game Shelves
 * As a logged in user, I want to be able to update the name of a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit` page:
+   * When I'm on the `/game-shelves/:id/edit` page:
       * I can click on a button to rename a game shelf that I have created.
          * So that I can change the name of a game shelf without affecting the games in that shelf.
 
