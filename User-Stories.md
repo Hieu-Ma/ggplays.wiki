@@ -86,7 +86,7 @@ also, Viewing Game Shelves -> the last two statements sound like it should be in
 
 ## Deleting Game Shelves
 * As a logged in user, I want to be able to delete a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit` page:
+   * When I'm on the `/game-shelves/:id` or `/game-shelves/edit` page:
       * I can click a button to delete a game shelf that I have created.
          * So that I can remove any game shelves and the associated game that I no longer want/need.
 
