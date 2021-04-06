@@ -59,7 +59,6 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `user_id` references `users` table
-* `game_id` references `games` table
 
 ## `shelves`
 | column name   | data type | details               |
