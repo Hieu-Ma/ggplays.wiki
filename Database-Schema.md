@@ -44,6 +44,7 @@
 | year_released | integer   | not null              |
 | developer    | varchar    | not null              |
 | platforms    | varchar    | not null              |
+| image_url    | varchar    | not null              |
 | genre_id      | integer   | not null, foreign key |
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
