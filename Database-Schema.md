@@ -1,5 +1,5 @@
 # Database Schema
-<img src="https://i.ibb.co/YWVnxVf/gg-Plays-Schema.png" alt="gg-Plays-Schema">
+<img src="https://i.ibb.co/MM0GBqn/gg-Plays-Schema.png" alt="gg-Plays-Schema">
 
 ## `users`
 | column name     | data type | details               |
@@ -56,7 +56,6 @@
 | id          | integer   | not null, primary key |
 | title | varchar    | not null              |
 | user_id      | integer   | not null, foreign key |
-| game_id      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `user_id` references `users` table
