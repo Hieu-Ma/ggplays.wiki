@@ -51,19 +51,19 @@
 # Game Shelf
 ## Viewing Game Shelf
 * As a logged in user, I want to be able to see a list of all games associated with a specific game shelf.
-   * When I am on the `/game-shelves/:id` page:
+   * When I am on the `/gameshelves/:id` page:
       * I can view all games in the associated game shelf.
          * So that I can keep track of what games I have in each game shelf.
 
 ## Creating Game Shelf
 * As a logged in user, I want to be able to add a game shelf of my choosing.
-   * When I'm on the `/game-shelves` page:
+   * When I'm on the `/gameshelves` page:
       * I can click a button to create a game shelf.
          * So that I create a category to store my games.
 
 ## Deleting Game Shelf
 * As a logged in user, I want to be able to delete a shelf from my game shelves.
-   * When I'm on the `/game-shelves/:id/delete` page:
+   * When I'm on the `/gameshelves/:id/delete` page:
       * I can click a button to delete a game shelf.
          * So that I can remove a shelf I no longer want in the a game shelves.
 
@@ -73,19 +73,19 @@
 
 ## Viewing Game Shelves
 * As a logged in user, I want to be able to view my game shelves and the games associated with the appropriate shelf.
-   * When I'm on the `/game-shelves` page:
+   * When I'm on the `/gameshelves` page:
       * I can click on a game shelf in a list of game shelves to see all of my games associated with that game shelf.
          * So that I can see what games are associated with a specific game shelf.
 
 ## Updating Game Shelves
 * As a logged in user, I want to be able to update the name of a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit` page:
+   * When I'm on the `/gameshelves/edit` page:
       * I can click on a button to rename a game shelf that I have created.
          * So that I can change the name of a game shelf without affecting the games in that shelf.
 
 ## Deleting Game Shelves
 * As a logged in user, I want to be able to delete a game shelf that I have created.
-   * When I'm on the `/game-shelves/edit` page:
+   * When I'm on the `/gameshelves/edit` page:
       * I can click a button to delete a game shelf that I have created.
          * So that I can remove any game shelves and the associated games that I no longer want/need.
 
