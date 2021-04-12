@@ -1,7 +1,5 @@
 # Welcome to the ggPlays wiki!
-This example will be based off of [Goodreads](https://www.goodreads.com/).
-
-ggPlays, a [Goodreads](https://www.goodreads.com/) clone, is a website for users to review and rate online video games.
+ggPlays is a web application that allows users to view various video games, publish game reviews, and catalog games into game shelves that can be customized. This was inspired by [Goodreads](https://www.goodreads.com/), a website where individuals can search for books, create reviews, catalog books into libraries, discuss all things books, and more.
 
 ## [Feature List](https://github.com/Hieu-Ma/ggplays/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
