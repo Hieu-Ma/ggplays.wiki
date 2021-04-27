@@ -1,5 +1,5 @@
 # Database Schema
-<img src="https://i.ibb.co/wNBRLY7/gg-Plays-Schema-2.png" alt="gg-Plays-Schema-2">
+<a href="https://ibb.co/KVNf0mY"><img src="https://i.ibb.co/XFyK2V9/Painterest-3.png" alt="Painterest-3" border="0"></a>
 
 ## `users`
 | column name     | data type | details               |
