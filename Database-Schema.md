@@ -1,5 +1,4 @@
 # Database Schema
-<a href="https://ibb.co/KVNf0mY"><img src="https://i.ibb.co/XFyK2V9/Painterest-3.png" alt="Painterest-3" border="0"></a>
 
 ## `users`
 | column name     | data type | details               |
